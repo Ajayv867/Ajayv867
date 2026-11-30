@@ -1,6 +1,6 @@
  Ajay Kushwaha 👋
 
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](www.linkedin.com/in/ajay-kushwaha-386588251)
+[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ajay-kushwaha-386588251)
 
 Happy to see you here!
 I'm Ajay, from Kushinagar, Uttar Pradesh. I'm a Computer Science diploma student who is building a career in data analytics, and I love turning numbers into decisions.
